@@ -61,5 +61,5 @@ AI-агенты · C++ (базовый) · работа с LLM
 
 Открыт к предложениям о работе — Junior Python Developer, системный аналитик, сопровождение ИС.
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/@GFaDiK)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:oshkinis@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/GFaDiK)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:oshkinis47@gmail.com)
